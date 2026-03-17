@@ -1,0 +1,1 @@
+deno --allow-net --allow-env --allow-read --unsafely-ignore-certificate-errors mercure-galant-articles-titles-autotagging.js
